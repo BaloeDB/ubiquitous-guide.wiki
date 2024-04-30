@@ -1,4 +1,3 @@
-# Definition of Done
 1. **Code Complete**: All code for the task is written.
 2. **Code Review**: You've reviewed your own code and made sure it's clean and readable.
 3. **Testing**: You've tested your code and it works as expected.
