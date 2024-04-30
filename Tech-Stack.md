@@ -1,21 +1,21 @@
-## Backend
+**Backend**
 - **Framework**: Spring Boot
 - **Programming Language**: Java
 - **Database**: Postgresql
 
-## Frontend
+**Frontend**
 - **Library**: React
 - **Programming Language**: TypeScript
 - **State Management**: React's built-in useState hook (Redux is not necessary for this simplified project)
 - **Styling**: Tailwind
 
-## Testing
+**Testing**
 - **Backend Testing**: JUnit (Java)
 - **Frontend Testing**: Jest and React Testing Library (JavaScript)
 
-## Version Control
+**Version Control**
 - Git
 
-## Development Environments
+**Development Environments**
 - Backend: IntelliJ IDEA
 - Frontend: Visual Studio Code
